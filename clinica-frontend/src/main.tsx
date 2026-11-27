@@ -14,6 +14,8 @@ import PrivateRoute from './components/PrivateRoute';
 import MedicalRecordList from './components/MedicalRecordList';
 import RegisterFormPatient from './components/RegisterFormPatient';
 import ConsultationForm from './components/ConsultationForm';
+import ExamForm from './components/ExamForm';
+import PatientDetails from './components/PatientDetails';
 
 const router = createBrowserRouter([
   {
@@ -31,6 +33,8 @@ const router = createBrowserRouter([
       { path: "/prontuarios", element: <MedicalRecordList /> },
       { path: "/pacientes", element: <RegisterFormPatient /> },
       { path: "/consultas", element: <ConsultationForm /> },
+      { path: "/exames", element: <ExamForm /> },
+      { path: "/paciente/:id", element: <PatientDetails /> },
     ]
   }
 ]);
